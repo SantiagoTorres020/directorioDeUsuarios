@@ -1,0 +1,6 @@
+@directorioDeUsuarios_HostAddress = http://localhost:5283
+
+GET {{directorioDeUsuarios_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
